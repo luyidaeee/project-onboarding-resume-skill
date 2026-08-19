@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目证据与简历档案"
+  short_description: "把项目代码与工作记录整理成可追溯证据、简历要点和面试素材"
+  default_prompt: "使用 $project-onboarding-resume 为当前项目建立 Project Digest 和 Evidence Ledger，区分项目能力与我的个人贡献。"
